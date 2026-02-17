@@ -1,0 +1,24 @@
+{
+  "name": "incident-tracker-backend",
+  "version": "1.0.0",
+  "description": "Backend for Incident Tracker Mini App",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "db:push": "prisma db push",
+    "db:seed": "node src/db/seed.js",
+    "db:studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.10.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "uuid": "^9.0.0",
+    "express-validator": "^7.0.1"
+  },
+  "devDependencies": {
+    "prisma": "^5.10.0"
+  }
+}
+
